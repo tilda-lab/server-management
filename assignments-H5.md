@@ -41,9 +41,12 @@ https://git-scm.com/docs/git-push.html?utm_source=chatgpt.com
 
 #
 
-a) Online. Tee uusi varasto GitHubiin
+a) Online. Uusi varasto GitHubiin.
 
-2026-12-08 start 21:46 / MacBook Pro (Apple M3 Pro) / macOS Tahoe version 26.6.1
+`21:58` Uusi repositorio luotu GitHubiin.
+
+<img width="1862" height="362" alt="2026-12-08 at 21 58 37" src="https://github.com/user-attachments/assets/ad6ff575-4892-4cc6-9f5e-782a0aa30818" />
+
 
 
 
