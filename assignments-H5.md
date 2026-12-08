@@ -47,6 +47,8 @@ a) Online. Uusi varasto GitHubiin.
 
 <img width="1862" height="362" alt="2026-12-08 at 21 58 37" src="https://github.com/user-attachments/assets/ad6ff575-4892-4cc6-9f5e-782a0aa30818" />
 
+#
+
 b) Dolly. Kloonaa edellisessä kohdassa tehty uusi varasto itsellesi, tee muutoksia omalla koneella, puske ne palvelimelle, ja näytä, että ne ilmestyvät weppiliittymään.
 
 `22:13` Kloonasin repositorion omalle koneelle.
@@ -75,6 +77,27 @@ git commit -m "Added a new file"
 git push
 ```
 
+Muutokset tallentuivat onnistuneesti GitHubin repositorioon.
+
+<img width="2564" height="470" alt="2026-12-08 at 22 31 42" src="https://github.com/user-attachments/assets/e29394fc-44f2-45c2-b1aa-0bf0100222a9" />
+
+#
+
+c) Doh! Tee tyhmä muutos gittiin, älä tee commit:tia. Tuhoa huonot muutokset ‘git reset --hard’.
+
+Muokkasin README-tiedostoa lisäämällä tekstin "OH NO, this is a big mistake to edit this file" Tämän jälkeen tarkistin repositorion tilan git status-komennolla ja lisäksi poistin tehdyt muutokset käyttämällä `git reset --hard`
+
+```Bash
+nano README.md
+cat README.md
+git status
+git diff # muutokset viimeisimmän commitin jälkeen
+git reset --hard
+```
+
+<img width="999" height="443" alt="2026-12-08 at 22 38 14" src="https://github.com/user-attachments/assets/c9ff8823-484b-433e-898f-dcb54be64bfe" />
+
+<img width="1007" height="228" alt="2026-12-08 at 22 39 19" src="https://github.com/user-attachments/assets/1911f1b5-a278-4749-9236-dceb29689fa4" />
 
 
 
