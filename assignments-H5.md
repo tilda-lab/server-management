@@ -43,9 +43,40 @@ https://git-scm.com/docs/git-push.html?utm_source=chatgpt.com
 
 a) Online. Uusi varasto GitHubiin.
 
-`21:58` Uusi repositorio luotu GitHubiin.
+`21:58` Tein uuden repositorion GitHubiin.
 
 <img width="1862" height="362" alt="2026-12-08 at 21 58 37" src="https://github.com/user-attachments/assets/ad6ff575-4892-4cc6-9f5e-782a0aa30818" />
+
+b) Dolly. Kloonaa edellisessä kohdassa tehty uusi varasto itsellesi, tee muutoksia omalla koneella, puske ne palvelimelle, ja näytä, että ne ilmestyvät weppiliittymään.
+
+`22:13` Kloonasin repositorion omalle koneelle.
+
+ ```Bash
+git clone # kloonaa varaston paikalliselle koneelle
+git status # tarkistaa repositorion tilan paikallisella koneella
+```
+
+<img width="1032" height="139" alt="2026-12-08 at 22 13 18" src="https://github.com/user-attachments/assets/0fded386-001e-4864-87ee-290824916f33" />
+
+`22:23` Lisäsin paikalliseen repositorioon uuden tiedoston.
+
+```Bash
+touch sunshine.md # uusi tiedosto
+nano sunshine.md # tiedoston muokkaus
+cat sunshine.md # tiedoston sisällön tarkistaminen
+git status # reposition tilan tarkistaminen
+```
+
+<img width="1102" height="288" alt="2026-12-08 at 22 23 07" src="https://github.com/user-attachments/assets/39a8ea4f-ce47-4e0b-9b78-01776870db0a" />
+
+```Bash 
+git add .
+git commit -m "Added a new file"
+git push
+```
+
+
+
 
 #
 
