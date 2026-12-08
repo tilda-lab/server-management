@@ -32,8 +32,18 @@ x) Gitin käyttö on lähinnä 'git add --all && git commit; git pull && git pus
 
 `;`tarkoittaa että seuraava komento suoritetaan tuloksesta riippumatta
 
+Lähteet:
+
+https://git-scm.com/docs/git-add?utm_source=chatgpt.com
+https://git-scm.com/docs/git-commit?utm_source=chatgpt.com
+https://git-scm.com/docs/git-pull?utm_source=chatgpt.com
+https://git-scm.com/docs/git-push.html?utm_source=chatgpt.com
+
 #
 
+a) Online. Tee uusi varasto GitHubiin
+
+2026-12-08 start 21:46 / MacBook Pro (Apple M3 Pro) / macOS Tahoe version 26.6.1
 
 
 
