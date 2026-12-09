@@ -99,6 +99,19 @@ git reset --hard
 
 <img width="1007" height="228" alt="2026-12-08 at 22 39 19" src="https://github.com/user-attachments/assets/1911f1b5-a278-4749-9236-dceb29689fa4" />
 
+#
+
+d) Tukki. Gitin loki ja käyttäjätiedot.
+
+Tarkastelin repositorion commit-historiaa komennoilla `git log` ja `git log --oneline`.Lokista näkee commitien tunnisteet, tekijätiedot, päivämäärät ja commit viestit. 
+
+Kokeilin myös komentoa `git show`. Tämä näyttää tiedostoista poistetut ja lisätyt rivit.
+
+Tarkistin Gitin käyttäjätiedot `git config user.name` ja `git config user.mail` Tiedoissa näkyi henkilökohtainen sähköpostiosoitteeni ja vaihdoin sen tilalle GitHubin yksityisen no-reply-osoitteen komennolla git config --global user.email "no-reply-sähköpostiosoite".
+
+<img width="1156" height="345" alt="2026-12-09 at 8 13 56" src="https://github.com/user-attachments/assets/b4d37a54-22be-4616-a48e-7270c42e60a6" />
+
+<img width="1243" height="64" alt="2026-12-09 at 8 21 03" src="https://github.com/user-attachments/assets/4ccaaffe-78e6-4c6d-8c6b-2f0e3583fdc4" />
 
 
 #
