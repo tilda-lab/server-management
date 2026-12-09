@@ -113,6 +113,14 @@ Tarkistin Gitin käyttäjätiedot `git config user.name` ja `git config user.mai
 
 <img width="1243" height="64" alt="2026-12-09 at 8 21 03" src="https://github.com/user-attachments/assets/4ccaaffe-78e6-4c6d-8c6b-2f0e3583fdc4" />
 
+Tarkistin asetukset muutoksen jäkeen. Uusi asetus vaikuttaa tuleviin committeihin, mutta ei muuta jo aiemmin tehtyjen committien tekijätietoja.
+
+#
+
+e) Gitanbile. Ansible-projektin lisääminen versionhallintaan
+
+Lisäsin Ansiblr-projektin Git-versionhallintaa komennolla `git add` Tein 
+
 
 #
 
