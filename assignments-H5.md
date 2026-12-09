@@ -119,7 +119,23 @@ Tarkistin asetukset muutoksen jäkeen. Uusi asetus vaikuttaa tuleviin committeih
 
 e) Gitanbile. Ansible-projektin lisääminen versionhallintaan
 
-Lisäsin Ansiblr-projektin Git-versionhallintaa komennolla `git add` Tein 
+2026-12-09 start 08:40 / MacBook Pro (Apple M3 Pro) / macOS Tahoe version 26.6.1
+
+Lisäsin Ansible-projektin Git-versionhallintaa valmistella git-repositorion ja lisäämällä koko projektin uuteen repositorioon.
+
+```Bash
+git init
+git add --all
+git status
+```
+
+<img width="1207" height="381" alt="2026-12-09 at 8 44 50" src="https://github.com/user-attachments/assets/018dc792-399b-4e17-99d9-c326a016730b" />
+
+
+Seuraavksi tein projektiin pienen muutoksen poistamalla curl-paketin. Tämän jälkeen ajoin Ansible-playbookin ja tarkistin toimivuuden. Lopuksi tallensin muutokset Git-varastoon `git commit` komennolla.
+
+<img width="1290" height="255" alt="2026-12-09 at 8 57 16" src="https://github.com/user-attachments/assets/8ef17da1-e265-469f-9d0c-c4b53347b72f" />
+
 
 
 #
@@ -130,6 +146,7 @@ Tehtävissä käytin OpenAI:n ChatGPT-tekoälyä teknisten käsitteiden selvent�
 
 Lähteet:
 
+Git User Manual. Luettavissa: https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F Luettu 8.12.
 
 
 
